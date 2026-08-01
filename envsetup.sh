@@ -1185,3 +1185,5 @@ addcompletions
 if [[ "$USE_LEFTOVERS" -eq 1 ]]; then
   leftovers
 fi
+
+export PS1="🌻$PS1"
